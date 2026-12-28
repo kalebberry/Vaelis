@@ -10,7 +10,7 @@ Rate each dimension 0 (conflicts with brief), 1 (partly effective), or 2 (effect
 
 - Brief fit: visual choices serve the audience, brand and functional goals.
 - Hierarchy: primary content is distinguishable from supporting material.
-- Spatial relationships: intervals, density, and negative space serve content rather than arbitrary emptiness or uniform padding.
+- Spatial relationships: intervals, density, and negative space serve content rather than arbitrary emptiness or uniform padding. Check heading-to-copy and heading-to-action breathing room, group-to-group intervals, and cross-axis alignment of horizontal peers; confirm stacked layouts preserve these relationships.
 - Page rhythm: section transitions, container width shifts, and repeated alignments create coherent pacing.
 - Typography and imagery: scale, framing, and placement support the intended reading sequence.
 - Compositional appropriateness: symmetry, asymmetry, repetition, or card groupings are justified by the content rather than applied by habit.
@@ -30,6 +30,7 @@ Keep technical verification separate using [Compose and Refine](../workflows/com
 | Multiple competing anchors | Reading entry point is unclear | Choose one dominant element per passage; multiple anchors may suit an index |
 | Arbitrary empty tracks | Space disconnects related content | Group related items and reserve intervals for transitions; deliberate emptiness is valid |
 | Repeated identical splits | Page pacing becomes predictable | Alternate text-led, image-led and compact passages using shared alignment; repetition can support systematic catalogs |
+| Redundant dividers enclosing empty space | Repeated boundaries can imply missing content and interrupt a continuous reading sequence | Let whitespace or a change of visual weight separate passages when sufficient; retain rules where they clarify chapter boundaries, data rows or functional groups |
 | Oversized headline with rigid height | Long or translated copy clips | Allow natural wrapping and growth; test real content |
 | Image crop removes subject | Visual meaning is lost | Choose framing and focal position deliberately; use uncropped media when detail matters |
 | Desktop composition merely shrunk | Reading and interaction become difficult | Recompose in source order at narrow widths |

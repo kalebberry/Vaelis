@@ -16,6 +16,22 @@ Refine existing context only: retrieve the composition guide for open-ended task
 
 Distilled observations: a visual anchor can arrive later in reading order; shared alignment can connect different geometries; a quieter passage may provide contrast; multiple images can form a single relational group; empty space can clarify grouping. These are options, not preferred patterns. Dense functional interfaces may require stable repeated geometry.
 
+## H2 — The Forgotten Kingdom (human-guided exploratory specimen)
+
+Approved by the user after eight revisions on 2026-12-28. Brief: fictional fantasy game landing page, editorial, atmospheric, premium artbook; mythic/ruined worldbuilding and a Discover the World action. Three user-supplied visual references were inspected in the conversation: a landscape editorial layout sheet (variable scale and shared anchors), a desktop/mobile travel wireframe (media grouping and responsive adaptation), and an Attack on Titan narrative prototype (layered hierarchy and pacing). Reference images are not republished here. The specimen used gradient plates, a ten-track narrative structure and a six-track landscape group, with native CSS for typography, vertical alignment and responsive exceptions.
+
+| Finding | Human feedback and refinement | Transferable guidance |
+| --- | --- | --- |
+| H2-001 | Hero imagery and sections felt too close; expanded narrative intervals | Distinguish within-group, between-group and section spacing |
+| H2-002 | Header links and button did not share a vertical line; centered the nested flex group | Choose cross-axis alignment explicitly; inspect peers |
+| H2-003 | Field journal groups needed modest vertical separation without splitting the composition | Preserve relational grouping while separating groups; avoid overlap |
+| H2-004 | Quote dividers made whitespace look like missing content; removed redundant rules | Use boundaries only when they clarify structure |
+| H2-005 | Closing title and action needed separation | Give actions a perceptible pause while preserving association |
+| H2-006 | Chronicle title and copy needed a more comfortable reading interval | Scale heading-to-prose spacing to typography and context |
+| H2-007 | Stacked phone content needed more room than the desktop gutter provided | Reassess vertical intervals after responsive reflow |
+
+The final revision received positive qualitative user feedback. Earlier conversation reported Chromium containment checks at 320, 390, 430, 768, 1024 and 1440 px. These are historical session observations, not newly executed repository verification. The specimen used a transcribed subset of Core v0.3.0, not the full distribution; no Core limitation was identified in that subset, but full-distribution compatibility remains unverified. The local HTML/screenshots are not included in this commit. This is a single human-guided example, not evidence that a revised skill improves independent agents. The seven findings are condensed into existing composition guidance and critique rather than added as mandatory aesthetic rules.
+
 ## Next evaluation (not executed)
 
 Use a fresh unfamiliar brief and permitted visual references. Compare baseline and treatment with the same model, Core, references, content, tools and budget. Include an open-ended multi-section task and a functional interface or local edit to check regression. Use independent sessions and record actual reference retrieval, reference interpretation, Core usage, authored layout declarations, screenshots at desktop/tablet/mobile, technical validation and human critique. Evaluate reference transfer, page rhythm, hierarchy, originality and correction burden separately from engineering checks. Do not reward asymmetric layouts or maximizing Vaelis attributes by default. If possible compare with a no-skill/Core-only condition using the same references; retain historical reports unchanged. Treat small samples as exploratory.
