@@ -22,6 +22,10 @@ Record a short rationale and suggested improvement per dimension. Review rendere
 
 Keep technical verification separate using [Compose and Refine](../workflows/compose-and-refine.md). Never trade accessibility or containment for aesthetic effect.
 
+## Expressive refinement
+
+Review the composition with decoration and motion removed: does the hierarchy still work? With real media, check whether cropping, masking and overlap improve the focal relationship rather than obscure it. Compare the still and moving experience; check whether effects clarify interaction or attention, remain restrained for the brief, and preserve readable content on touch, keyboard and reduced-motion settings. Avoid making visual effects a checklist of required features. A static, unmasked image may be the strongest choice.
+
 ## Editorial anti-patterns (context-dependent)
 
 | Symptom | Why it can weaken a composition | Alternative / valid exception |
