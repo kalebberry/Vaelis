@@ -2,7 +2,7 @@
 
 ## Compose a page, not a collection of sections
 
-Identify the narrative goal and dominant content first. Establish recurring alignment anchors. Alternate dense and quiet passages where appropriate; avoid repetitive equal-weight cards unless the content benefits from equality. Let headline scale, image framing and reading width influence track allocation without prescribing fonts or colors. On narrow containers, reconsider grouping and hierarchy rather than assuming stacking alone is sufficient. Preserve semantic reading order.
+Identify the narrative goal and dominant content first. Establish recurring alignment anchors. Alternate dense and quiet passages where appropriate; avoid repetitive equal-weight cards unless the content benefits from equality. Let headline scale, image framing and reading width influence track allocation without prescribing fonts or colors. On narrow containers, reconsider grouping and hierarchy rather than assuming stacking alone is sufficient. Preserve semantic reading order. Inspect the full-page silhouette at a reduced scale before examining individual passages: look for shared edges, competing anchors, repetitive silhouettes, disconnected whitespace, and transitions that support the reading sequence. Compare with supplied references at the level of relationships rather than resemblance. A repeated rhythm may be deliberate; change it only when it weakens the brief.
 
 ## Visual review rubric (proposed, separate from technical benchmarks)
 
@@ -16,6 +16,7 @@ Rate each dimension 0 (conflicts with brief), 1 (partly effective), or 2 (effect
 - Compositional appropriateness: symmetry, asymmetry, repetition, or card groupings are justified by the content rather than applied by habit.
 - Cohesion: sections feel related without requiring identical geometry.
 - Meaningful refinement: critique leads to targeted, visible improvements rather than cosmetic churn.
+- Reference transfer (when supplied): identify which observed relationships were adapted, which were intentionally not carried over, and whether the new composition serves its own content without reproducing the source.
 
 Record a short rationale and suggested improvement per dimension. Review rendered desktop and narrow-container screenshots when available; seek human review for subjective judgments. Without rendered evidence, explicitly report a **static review** rather than rendered visual verification. Do not treat a score as objective aesthetic truth or claim the reference library improves agent performance without comparative trials.
 
