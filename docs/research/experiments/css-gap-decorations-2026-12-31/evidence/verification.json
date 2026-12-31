@@ -1,0 +1,442 @@
+[
+  {
+    "width": 1440,
+    "mode": "native",
+    "support": {
+      "row": true,
+      "column": true,
+      "subgrid": true,
+      "break": true
+    },
+    "viewport": 1440,
+    "document": 1440,
+    "sizes": {
+      "stage": {
+        "width": 1000,
+        "scroll": 998,
+        "columns": "none",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      },
+      "matrix": {
+        "width": 950,
+        "scroll": 950,
+        "columns": "300.656px 300.672px 300.656px",
+        "rowRule": "1px solid rgb(145, 135, 122)",
+        "columnRule": "1px solid rgb(145, 135, 122)"
+      },
+      "sub-parent": {
+        "width": 950,
+        "scroll": 950,
+        "columns": "300.656px 300.672px 300.656px",
+        "rowRule": "1px solid rgb(145, 135, 122)",
+        "columnRule": "1px solid rgb(145, 135, 122)"
+      },
+      "flex-demo": {
+        "width": 950,
+        "scroll": 950,
+        "columns": "none",
+        "rowRule": "1px solid rgb(145, 135, 122)",
+        "columnRule": "1px solid rgb(145, 135, 122)"
+      }
+    },
+    "status": "Native gap rules: supported \u00b7 Showing native rules.",
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "mode": "border",
+    "support": {
+      "row": true,
+      "column": true,
+      "subgrid": true,
+      "break": true
+    },
+    "viewport": 1440,
+    "document": 1440,
+    "sizes": {
+      "stage": {
+        "width": 1000,
+        "scroll": 998,
+        "columns": "none",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      },
+      "matrix": {
+        "width": 950,
+        "scroll": 950,
+        "columns": "300.656px 300.672px 300.656px",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      },
+      "sub-parent": {
+        "width": 950,
+        "scroll": 950,
+        "columns": "300.656px 300.672px 300.656px",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      },
+      "flex-demo": {
+        "width": 950,
+        "scroll": 950,
+        "columns": "none",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      }
+    },
+    "status": "Native gap rules: supported \u00b7 Showing border fallback.",
+    "errors": []
+  },
+  {
+    "width": 1024,
+    "mode": "native",
+    "support": {
+      "row": true,
+      "column": true,
+      "subgrid": true,
+      "break": true
+    },
+    "viewport": 1024,
+    "document": 1024,
+    "sizes": {
+      "stage": {
+        "width": 942,
+        "scroll": 940,
+        "columns": "none",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      },
+      "matrix": {
+        "width": 899,
+        "scroll": 899,
+        "columns": "283.719px 283.719px 283.719px",
+        "rowRule": "1px solid rgb(145, 135, 122)",
+        "columnRule": "1px solid rgb(145, 135, 122)"
+      },
+      "sub-parent": {
+        "width": 899,
+        "scroll": 899,
+        "columns": "283.719px 283.719px 283.719px",
+        "rowRule": "1px solid rgb(145, 135, 122)",
+        "columnRule": "1px solid rgb(145, 135, 122)"
+      },
+      "flex-demo": {
+        "width": 899,
+        "scroll": 899,
+        "columns": "none",
+        "rowRule": "1px solid rgb(145, 135, 122)",
+        "columnRule": "1px solid rgb(145, 135, 122)"
+      }
+    },
+    "status": "Native gap rules: supported \u00b7 Showing native rules.",
+    "errors": []
+  },
+  {
+    "width": 1024,
+    "mode": "border",
+    "support": {
+      "row": true,
+      "column": true,
+      "subgrid": true,
+      "break": true
+    },
+    "viewport": 1024,
+    "document": 1024,
+    "sizes": {
+      "stage": {
+        "width": 942,
+        "scroll": 940,
+        "columns": "none",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      },
+      "matrix": {
+        "width": 899,
+        "scroll": 899,
+        "columns": "283.719px 283.719px 283.719px",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      },
+      "sub-parent": {
+        "width": 899,
+        "scroll": 899,
+        "columns": "283.719px 283.719px 283.719px",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      },
+      "flex-demo": {
+        "width": 899,
+        "scroll": 899,
+        "columns": "none",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      }
+    },
+    "status": "Native gap rules: supported \u00b7 Showing border fallback.",
+    "errors": []
+  },
+  {
+    "width": 768,
+    "mode": "native",
+    "support": {
+      "row": true,
+      "column": true,
+      "subgrid": true,
+      "break": true
+    },
+    "viewport": 768,
+    "document": 768,
+    "sizes": {
+      "stage": {
+        "width": 707,
+        "scroll": 705,
+        "columns": "none",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      },
+      "matrix": {
+        "width": 674,
+        "scroll": 674,
+        "columns": "208.609px 208.609px 208.609px",
+        "rowRule": "1px solid rgb(145, 135, 122)",
+        "columnRule": "1px solid rgb(145, 135, 122)"
+      },
+      "sub-parent": {
+        "width": 674,
+        "scroll": 674,
+        "columns": "208.609px 208.609px 208.609px",
+        "rowRule": "1px solid rgb(145, 135, 122)",
+        "columnRule": "1px solid rgb(145, 135, 122)"
+      },
+      "flex-demo": {
+        "width": 674,
+        "scroll": 674,
+        "columns": "none",
+        "rowRule": "1px solid rgb(145, 135, 122)",
+        "columnRule": "1px solid rgb(145, 135, 122)"
+      }
+    },
+    "status": "Native gap rules: supported \u00b7 Showing native rules.",
+    "errors": []
+  },
+  {
+    "width": 768,
+    "mode": "border",
+    "support": {
+      "row": true,
+      "column": true,
+      "subgrid": true,
+      "break": true
+    },
+    "viewport": 768,
+    "document": 768,
+    "sizes": {
+      "stage": {
+        "width": 707,
+        "scroll": 705,
+        "columns": "none",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      },
+      "matrix": {
+        "width": 674,
+        "scroll": 674,
+        "columns": "208.609px 208.609px 208.609px",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      },
+      "sub-parent": {
+        "width": 674,
+        "scroll": 674,
+        "columns": "208.609px 208.609px 208.609px",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      },
+      "flex-demo": {
+        "width": 674,
+        "scroll": 674,
+        "columns": "none",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      }
+    },
+    "status": "Native gap rules: supported \u00b7 Showing border fallback.",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "mode": "native",
+    "support": {
+      "row": true,
+      "column": true,
+      "subgrid": true,
+      "break": true
+    },
+    "viewport": 390,
+    "document": 390,
+    "sizes": {
+      "stage": {
+        "width": 358,
+        "scroll": 356,
+        "columns": "none",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      },
+      "matrix": {
+        "width": 332,
+        "scroll": 332,
+        "columns": "158px 158px",
+        "rowRule": "1px solid rgb(145, 135, 122)",
+        "columnRule": "1px solid rgb(145, 135, 122)"
+      },
+      "sub-parent": {
+        "width": 332,
+        "scroll": 332,
+        "columns": "158px 158px",
+        "rowRule": "1px solid rgb(145, 135, 122)",
+        "columnRule": "1px solid rgb(145, 135, 122)"
+      },
+      "flex-demo": {
+        "width": 332,
+        "scroll": 332,
+        "columns": "none",
+        "rowRule": "1px solid rgb(145, 135, 122)",
+        "columnRule": "1px solid rgb(145, 135, 122)"
+      }
+    },
+    "status": "Native gap rules: supported \u00b7 Showing native rules.",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "mode": "border",
+    "support": {
+      "row": true,
+      "column": true,
+      "subgrid": true,
+      "break": true
+    },
+    "viewport": 390,
+    "document": 390,
+    "sizes": {
+      "stage": {
+        "width": 358,
+        "scroll": 356,
+        "columns": "none",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      },
+      "matrix": {
+        "width": 332,
+        "scroll": 332,
+        "columns": "158px 158px",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      },
+      "sub-parent": {
+        "width": 332,
+        "scroll": 332,
+        "columns": "158px 158px",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      },
+      "flex-demo": {
+        "width": 332,
+        "scroll": 332,
+        "columns": "none",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      }
+    },
+    "status": "Native gap rules: supported \u00b7 Showing border fallback.",
+    "errors": []
+  },
+  {
+    "width": 320,
+    "mode": "native",
+    "support": {
+      "row": true,
+      "column": true,
+      "subgrid": true,
+      "break": true
+    },
+    "viewport": 320,
+    "document": 320,
+    "sizes": {
+      "stage": {
+        "width": 288,
+        "scroll": 286,
+        "columns": "none",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      },
+      "matrix": {
+        "width": 262,
+        "scroll": 262,
+        "columns": "262px",
+        "rowRule": "1px solid rgb(145, 135, 122)",
+        "columnRule": "1px solid rgb(145, 135, 122)"
+      },
+      "sub-parent": {
+        "width": 262,
+        "scroll": 262,
+        "columns": "262px",
+        "rowRule": "1px solid rgb(145, 135, 122)",
+        "columnRule": "1px solid rgb(145, 135, 122)"
+      },
+      "flex-demo": {
+        "width": 262,
+        "scroll": 262,
+        "columns": "none",
+        "rowRule": "1px solid rgb(145, 135, 122)",
+        "columnRule": "1px solid rgb(145, 135, 122)"
+      }
+    },
+    "status": "Native gap rules: supported \u00b7 Showing native rules.",
+    "errors": []
+  },
+  {
+    "width": 320,
+    "mode": "border",
+    "support": {
+      "row": true,
+      "column": true,
+      "subgrid": true,
+      "break": true
+    },
+    "viewport": 320,
+    "document": 320,
+    "sizes": {
+      "stage": {
+        "width": 288,
+        "scroll": 286,
+        "columns": "none",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      },
+      "matrix": {
+        "width": 262,
+        "scroll": 262,
+        "columns": "262px",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      },
+      "sub-parent": {
+        "width": 262,
+        "scroll": 262,
+        "columns": "262px",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      },
+      "flex-demo": {
+        "width": 262,
+        "scroll": 262,
+        "columns": "none",
+        "rowRule": "3px rgb(34, 44, 49)",
+        "columnRule": "3px rgb(34, 44, 49)"
+      }
+    },
+    "status": "Native gap rules: supported \u00b7 Showing border fallback.",
+    "errors": []
+  }
+]
